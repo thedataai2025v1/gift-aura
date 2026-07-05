@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+/*
+ * Design tokens matching the GiftAura mockups
+ * (screenshots/giftaura_*_mockup.html): brand maroon #A32D2D,
+ * neutral surfaces/text scale, rounded cards.
+ */
+@theme {
+  --color-brand: #a32d2d;
+  --color-brand-light: #fff5f5;
+  --color-brand-tint: #fcebeb;
+
+  --color-surface-1: #f7f7f8;
+  --color-border: #e5e5e8;
+
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #55555f;
+  --color-text-muted: #8a8a94;
+
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+@layer components {
+  .input {
+    @apply w-full rounded-md border border-border px-3 py-2 text-sm;
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "giftaura-frontend",
+  "private": true,
+  "scripts": {
+    "dev:customer": "pnpm --filter @giftaura/customer dev",
+    "dev:admin": "pnpm --filter @giftaura/admin dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "lint": "pnpm -r lint"
+  }
+}

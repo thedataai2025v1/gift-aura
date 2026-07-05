@@ -1,0 +1,112 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:var(--font-sans)}
+.site{background:#fff;border:0.5px solid var(--border);border-radius:12px;overflow:hidden;font-size:13px}
+.topbar{background:#A32D2D;color:#fff;padding:6px 20px;font-size:11px;text-align:center}
+.header{padding:10px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:0.5px solid var(--border)}
+.logo{font-size:16px;font-weight:500;color:#A32D2D}
+.breadcrumb{padding:8px 20px;font-size:11px;color:var(--text-muted)}
+.breadcrumb span{color:#A32D2D}
+.prod-layout{display:grid;grid-template-columns:1fr 1fr;gap:20px;padding:16px 20px}
+.prod-images{display:flex;gap:8px}
+.thumbs{display:flex;flex-direction:column;gap:6px}
+.thumb{width:44px;height:44px;border-radius:6px;border:0.5px solid var(--border);display:flex;align-items:center;justify-content:center;font-size:16px}
+.thumb.active{border-color:#A32D2D}
+.main-img{flex:1;background:#FFF0F0;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:48px;min-height:200px}
+.prod-info h1{font-size:16px;font-weight:500;color:var(--text-primary);margin-bottom:6px}
+.rating{display:flex;align-items:center;gap:6px;margin-bottom:8px}
+.stars{color:#F9A825;font-size:12px}
+.rat-count{font-size:11px;color:var(--text-muted)}
+.price-row{display:flex;align-items:baseline;gap:8px;margin-bottom:10px}
+.price{font-size:22px;font-weight:500;color:#A32D2D}
+.old-price{font-size:13px;color:var(--text-muted);text-decoration:line-through}
+.discount{font-size:12px;color:#2E7D32;background:#F0FFF4;padding:2px 8px;border-radius:4px}
+.tag-row{display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap}
+.tag{font-size:10px;padding:3px 8px;border-radius:4px}
+.desc{font-size:12px;color:var(--text-secondary);line-height:1.6;margin-bottom:12px}
+.opt-label{font-size:11px;font-weight:500;color:var(--text-primary);margin-bottom:6px}
+.qty-row{display:flex;align-items:center;gap:8px;margin-bottom:14px}
+.qty-btn{width:28px;height:28px;border:0.5px solid var(--border);border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:14px;cursor:pointer}
+.btn-primary{background:#A32D2D;color:#fff;padding:10px 0;border-radius:6px;font-size:13px;text-align:center;margin-bottom:8px;width:100%}
+.btn-secondary{border:0.5px solid #A32D2D;color:#A32D2D;padding:10px 0;border-radius:6px;font-size:13px;text-align:center;width:100%}
+.delivery-info{background:var(--surface-1);border-radius:6px;padding:10px 12px;margin-top:10px;font-size:11px;color:var(--text-secondary)}
+.review-section{padding:16px 20px;border-top:0.5px solid var(--border)}
+.review-card{border:0.5px solid var(--border);border-radius:8px;padding:10px;margin-bottom:8px}
+.reviewer{font-size:11px;font-weight:500;color:var(--text-primary)}
+.rev-date{font-size:10px;color:var(--text-muted)}
+.rev-text{font-size:11px;color:var(--text-secondary);margin-top:4px;line-height:1.5}
+</style>
+<h2 class="sr-only">GiftAura product detail page mockup showing product image, price, add to cart, and reviews</h2>
+<div class="site">
+  <div class="topbar">Free shipping on orders above ₹999 | Easy 7-day returns</div>
+  <div class="header">
+    <div class="logo">GiftAura</div>
+    <div style="flex:1;max-width:260px;margin:0 16px"><input type="text" placeholder="Search gifts..." style="width:100%;font-size:11px"></div>
+    <div style="display:flex;gap:12px;font-size:11px;color:var(--text-secondary)">
+      <span><i class="ti ti-user" aria-hidden="true"></i> Login</span>
+      <span><i class="ti ti-heart" aria-hidden="true"></i></span>
+      <span style="color:#A32D2D"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Cart (2)</span>
+    </div>
+  </div>
+  <div class="breadcrumb">Home › Birthday gifts › <span>Birthday gift hamper</span></div>
+  <div class="prod-layout">
+    <div class="prod-images">
+      <div class="thumbs">
+        <div class="thumb active"><i class="ti ti-gift" style="color:#A32D2D" aria-hidden="true"></i></div>
+        <div class="thumb"><i class="ti ti-package" style="color:var(--text-muted)" aria-hidden="true"></i></div>
+        <div class="thumb"><i class="ti ti-photo" style="color:var(--text-muted)" aria-hidden="true"></i></div>
+      </div>
+      <div class="main-img"><i class="ti ti-gift" style="color:#A32D2D" aria-hidden="true"></i></div>
+    </div>
+    <div class="prod-info">
+      <h1>Birthday gift hamper — chocolate & flowers</h1>
+      <div class="rating">
+        <div class="stars">★★★★★</div>
+        <div class="rat-count">4.8 (124 reviews)</div>
+      </div>
+      <div class="price-row">
+        <div class="price">₹799</div>
+        <div class="old-price">₹999</div>
+        <div class="discount">20% off</div>
+      </div>
+      <div class="tag-row">
+        <span class="tag" style="background:#FFF0F0;color:#A32D2D">Birthday</span>
+        <span class="tag" style="background:#F0FFF4;color:#2E7D32">Gift wrapped</span>
+        <span class="tag" style="background:#E3F2FD;color:#1565C0">Free delivery</span>
+      </div>
+      <div class="desc">A beautiful birthday hamper with premium chocolates, a handwritten card, and a bouquet of fresh flowers. Delivered in an elegant gift box with ribbon.</div>
+      <div class="opt-label">Quantity</div>
+      <div class="qty-row">
+        <div class="qty-btn">−</div>
+        <span style="font-size:13px;font-weight:500">1</span>
+        <div class="qty-btn">+</div>
+      </div>
+      <div class="btn-primary"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Add to cart</div>
+      <div class="btn-secondary"><i class="ti ti-heart" aria-hidden="true"></i> Add to wishlist</div>
+      <div class="delivery-info">
+        <div><i class="ti ti-truck" aria-hidden="true"></i> Free delivery on this order</div>
+        <div style="margin-top:4px"><i class="ti ti-calendar" aria-hidden="true"></i> Delivered in 3–5 business days</div>
+        <div style="margin-top:4px"><i class="ti ti-refresh" aria-hidden="true"></i> Easy 7-day returns</div>
+      </div>
+    </div>
+  </div>
+  <div class="review-section">
+    <div style="font-size:14px;font-weight:500;margin-bottom:12px">Customer reviews</div>
+    <div class="review-card">
+      <div style="display:flex;justify-content:space-between">
+        <div class="reviewer">Priya S.</div>
+        <div class="rev-date">June 2026</div>
+      </div>
+      <div class="stars" style="font-size:11px;margin:3px 0">★★★★★</div>
+      <div class="rev-text">Lovely hamper! The packaging was beautiful and delivery was on time. My friend absolutely loved it for her birthday.</div>
+    </div>
+    <div class="review-card">
+      <div style="display:flex;justify-content:space-between">
+        <div class="reviewer">Rahul M.</div>
+        <div class="rev-date">May 2026</div>
+      </div>
+      <div class="stars" style="font-size:11px;margin:3px 0">★★★★☆</div>
+      <div class="rev-text">Good quality products. The chocolates were fresh and the flowers were beautiful. Would order again.</div>
+    </div>
+  </div>
+</div>

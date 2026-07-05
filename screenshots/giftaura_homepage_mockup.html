@@ -1,0 +1,123 @@
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0;font-family:var(--font-sans)}
+.site{background:#fff;border:0.5px solid var(--border);border-radius:12px;overflow:hidden;font-size:13px}
+.topbar{background:#A32D2D;color:#fff;padding:8px 20px;display:flex;justify-content:space-between;align-items:center;font-size:12px}
+.header{padding:12px 20px;display:flex;justify-content:space-between;align-items:center;border-bottom:0.5px solid var(--border)}
+.logo{font-size:18px;font-weight:500;color:#A32D2D}
+.logo span{font-size:11px;color:var(--text-muted);display:block;font-weight:400}
+.header-right{display:flex;gap:16px;align-items:center;font-size:12px;color:var(--text-secondary)}
+.nav{padding:8px 20px;display:flex;gap:20px;border-bottom:0.5px solid var(--border);font-size:12px;color:var(--text-secondary)}
+.nav span{cursor:pointer}.nav span.active{color:#A32D2D;font-weight:500}
+.hero{background:#FFF5F5;padding:30px 20px;display:flex;justify-content:space-between;align-items:center}
+.hero-text h1{font-size:22px;font-weight:500;color:#A32D2D;line-height:1.3}
+.hero-text p{font-size:12px;color:var(--text-secondary);margin:8px 0 14px}
+.hero-btn{background:#A32D2D;color:#fff;padding:8px 18px;border-radius:6px;font-size:12px;display:inline-block}
+.hero-img{width:180px;height:120px;background:#FCEBEB;border-radius:8px;display:flex;align-items:center;justify-content:center;color:#A32D2D;font-size:11px;text-align:center}
+.section{padding:20px}
+.section-title{font-size:15px;font-weight:500;color:var(--text-primary);margin-bottom:14px}
+.cat-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:8px}
+.cat-item{text-align:center}
+.cat-box{width:100%;aspect-ratio:1;border-radius:8px;display:flex;align-items:center;justify-content:center;margin-bottom:4px;font-size:18px}
+.cat-name{font-size:10px;color:var(--text-secondary)}
+.prod-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.prod-card{border:0.5px solid var(--border);border-radius:8px;overflow:hidden}
+.prod-img{height:80px;display:flex;align-items:center;justify-content:center;font-size:22px}
+.prod-info{padding:8px}
+.prod-name{font-size:11px;font-weight:500;color:var(--text-primary)}
+.prod-price{font-size:11px;color:#A32D2D;margin-top:2px}
+.prod-old{font-size:10px;color:var(--text-muted);text-decoration:line-through}
+.offer-banner{background:#FFF5F5;border:0.5px solid #FCEBEB;border-radius:8px;padding:14px 20px;margin:0 20px 20px;display:flex;justify-content:space-between;align-items:center}
+.offer-text{font-size:13px;font-weight:500;color:#A32D2D}
+.offer-sub{font-size:11px;color:var(--text-secondary);margin-top:2px}
+.offer-code{background:#A32D2D;color:#fff;padding:6px 14px;border-radius:6px;font-size:11px}
+.trust{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:0 20px 20px}
+.trust-item{text-align:center;padding:12px 8px;background:var(--surface-1);border-radius:8px}
+.trust-icon{font-size:20px;margin-bottom:4px}
+.trust-title{font-size:11px;font-weight:500;color:var(--text-primary)}
+.trust-sub{font-size:10px;color:var(--text-muted)}
+.footer{background:#1a1a2e;color:#aaa;padding:20px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:16px}
+.footer-logo{color:#fff;font-size:14px;font-weight:500;margin-bottom:6px}
+.footer-tag{font-size:10px;color:#888;margin-bottom:8px}
+.footer h4{color:#fff;font-size:11px;font-weight:500;margin-bottom:8px}
+.footer ul{list-style:none}
+.footer ul li{font-size:10px;color:#888;padding:2px 0}
+.footer-bottom{background:#111;color:#666;font-size:10px;padding:8px 20px;text-align:center}
+</style>
+<h2 class="sr-only">GiftAura homepage mockup showing header, navigation, hero banner, gift categories, featured products, offer banner, trust signals, and footer</h2>
+<div class="site">
+  <div class="topbar">
+    <span><i class="ti ti-truck" aria-hidden="true"></i> Free shipping on orders above ₹999</span>
+    <span><i class="ti ti-phone" aria-hidden="true"></i> +91 98765 43210 &nbsp;|&nbsp; <i class="ti ti-brand-instagram" aria-hidden="true"></i> <i class="ti ti-brand-facebook" aria-hidden="true"></i></span>
+  </div>
+  <div class="header">
+    <div class="logo">GiftAura <span>Gifts for Every Moment</span></div>
+    <div style="flex:1;max-width:300px;margin:0 20px">
+      <input type="text" placeholder="Search for gifts..." style="width:100%;font-size:12px">
+    </div>
+    <div class="header-right">
+      <span><i class="ti ti-user" aria-hidden="true"></i> Login</span>
+      <span><i class="ti ti-heart" aria-hidden="true"></i> Wishlist</span>
+      <span style="color:#A32D2D"><i class="ti ti-shopping-cart" aria-hidden="true"></i> Cart (0)</span>
+    </div>
+  </div>
+  <div class="nav">
+    <span class="active">Home</span>
+    <span>Shop by category ▾</span>
+    <span>Birthday gifts</span>
+    <span>Anniversary gifts</span>
+    <span>Wedding gifts</span>
+    <span>Festival gifts</span>
+    <span>Corporate gifts</span>
+    <span style="color:#A32D2D">Offers</span>
+    <span>About us</span>
+    <span>Contact us</span>
+  </div>
+  <div class="hero">
+    <div class="hero-text">
+      <h1>Gifts for<br>Every Moment</h1>
+      <p>Birthday, Anniversary, Wedding,<br>Festival & Personalized gifts — all in one place</p>
+      <div class="hero-btn">Shop now</div>
+    </div>
+    <div class="hero-img">
+      <div><i class="ti ti-gift" style="font-size:40px;color:#A32D2D" aria-hidden="true"></i><br>Gift hampers<br>& more</div>
+    </div>
+  </div>
+  <div class="section">
+    <div class="section-title">Shop by category</div>
+    <div class="cat-grid">
+      <div class="cat-item"><div class="cat-box" style="background:#FFF0F0"><i class="ti ti-cake" style="color:#A32D2D" aria-hidden="true"></i></div><div class="cat-name">Birthday gifts</div></div>
+      <div class="cat-item"><div class="cat-box" style="background:#FFF0F5"><i class="ti ti-heart" style="color:#C2185B" aria-hidden="true"></i></div><div class="cat-name">Anniversary gifts</div></div>
+      <div class="cat-item"><div class="cat-box" style="background:#F0F4FF"><i class="ti ti-rings" style="color:#3949AB" aria-hidden="true"></i></div><div class="cat-name">Wedding gifts</div></div>
+      <div class="cat-item"><div class="cat-box" style="background:#FFF8E1"><i class="ti ti-star" style="color:#F9A825" aria-hidden="true"></i></div><div class="cat-name">Festival gifts</div></div>
+      <div class="cat-item"><div class="cat-box" style="background:#F0FFF4"><i class="ti ti-pencil" style="color:#2E7D32" aria-hidden="true"></i></div><div class="cat-name">Personalized gifts</div></div>
+      <div class="cat-item"><div class="cat-box" style="background:#F3E5F5"><i class="ti ti-briefcase" style="color:#7B1FA2" aria-hidden="true"></i></div><div class="cat-name">Corporate gifts</div></div>
+    </div>
+  </div>
+  <div class="offer-banner">
+    <div><div class="offer-text">First order special — 10% off!</div><div class="offer-sub">Use code GIFT10 at checkout. Valid on all orders above ₹499</div></div>
+    <div class="offer-code">GIFT10</div>
+  </div>
+  <div class="section" style="padding-top:0">
+    <div class="section-title">Top gifts this week</div>
+    <div class="prod-grid">
+      <div class="prod-card"><div class="prod-img" style="background:#FFF0F0"><i class="ti ti-gift" style="color:#A32D2D" aria-hidden="true"></i></div><div class="prod-info"><div class="prod-name">Birthday gift hamper</div><div style="display:flex;gap:6px;align-items:center;margin-top:4px"><div class="prod-price">₹799</div><div class="prod-old">₹999</div></div></div></div>
+      <div class="prod-card"><div class="prod-img" style="background:#FFF0F5"><i class="ti ti-heart" style="color:#C2185B" aria-hidden="true"></i></div><div class="prod-info"><div class="prod-name">Anniversary couple box</div><div style="display:flex;gap:6px;align-items:center;margin-top:4px"><div class="prod-price">₹1,299</div><div class="prod-old">₹1,599</div></div></div></div>
+      <div class="prod-card"><div class="prod-img" style="background:#F0FFF4"><i class="ti ti-pencil" style="color:#2E7D32" aria-hidden="true"></i></div><div class="prod-info"><div class="prod-name">Personalized photo frame</div><div style="display:flex;gap:6px;align-items:center;margin-top:4px"><div class="prod-price">₹499</div><div class="prod-old">₹699</div></div></div></div>
+      <div class="prod-card"><div class="prod-img" style="background:#FFF8E1"><i class="ti ti-star" style="color:#F9A825" aria-hidden="true"></i></div><div class="prod-info"><div class="prod-name">Diwali gift hamper</div><div style="display:flex;gap:6px;align-items:center;margin-top:4px"><div class="prod-price">₹1,499</div><div class="prod-old">₹1,999</div></div></div></div>
+    </div>
+  </div>
+  <div class="trust">
+    <div class="trust-item"><div class="trust-icon"><i class="ti ti-truck" style="color:#A32D2D" aria-hidden="true"></i></div><div class="trust-title">Free shipping</div><div class="trust-sub">On orders above ₹999</div></div>
+    <div class="trust-item"><div class="trust-icon"><i class="ti ti-shield-check" style="color:#2E7D32" aria-hidden="true"></i></div><div class="trust-title">100% genuine</div><div class="trust-sub">Quality guaranteed</div></div>
+    <div class="trust-item"><div class="trust-icon"><i class="ti ti-refresh" style="color:#1565C0" aria-hidden="true"></i></div><div class="trust-title">Easy returns</div><div class="trust-sub">7 day return policy</div></div>
+    <div class="trust-item"><div class="trust-icon"><i class="ti ti-package" style="color:#7B1FA2" aria-hidden="true"></i></div><div class="trust-title">Gift wrapping</div><div class="trust-sub">Free on every order</div></div>
+  </div>
+  <div class="footer">
+    <div><div class="footer-logo">GiftAura</div><div class="footer-tag">Gifts for Every Moment</div><div style="font-size:10px;color:#666">Nellore, Andhra Pradesh, India<br>+91 98765 43210<br>hello@giftaura.in</div></div>
+    <div><h4>Shop</h4><ul><li>Birthday gifts</li><li>Anniversary gifts</li><li>Wedding gifts</li><li>Festival gifts</li><li>Personalized gifts</li><li>Corporate gifts</li></ul></div>
+    <div><h4>Customer support</h4><ul><li>Help center</li><li>Track order</li><li>Shipping info</li><li>Returns</li><li>Contact us</li></ul></div>
+    <div><h4>Company</h4><ul><li>About us</li><li>Privacy policy</li><li>Refund policy</li><li>Terms & conditions</li><li>Careers</li></ul></div>
+  </div>
+  <div class="footer-bottom">© 2026 GiftAura. All rights reserved.</div>
+</div>
